@@ -1,0 +1,1 @@
+This dataset contains information on 100 natural tree species, including those listed on the IUCN Red List of Threatened Species. It also provides details on their respective floristic regions, offering valuable insights into species distribution, conservation status, and ecological diversity.
